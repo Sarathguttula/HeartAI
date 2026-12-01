@@ -131,7 +131,7 @@ HeartAi/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HeartAi.git
+git clone https://github.com/Sarathguttula/HeartAi.git
 cd HeartAi
 ```
 
